@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Understanding … in a visual way — Books by Aurélie Vache</title>
+  <meta name="description" content="Learn Kubernetes, Docker and Kyverno through hand-drawn sketchnotes. Three technical books by Aurélie Vache, available in paperback on Amazon and as ebooks on Gumroad.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Understanding Cloud Native technologies in a visual way">
+  <meta property="og:description" content="Kubernetes, Docker and Kyverno explained with sketchnotes. Paperback on Amazon, ebook on Gumroad.">
+  <meta property="og:image" content="https://scraly.github.io/understanding-in-a-visual-way/images/og-collection.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Store links. Each book's buttons are marked data-buy="<book>-paperback|ebook";
+  the ebook bundle is data-buy="bundle".
+  Amazon author store: https://www.amazon.com/stores/author/B09WHB5YR6
+  Gumroad store:       https://aurelievache.gumroad.com/
+  Gumroad bundle:      https://aurelievache.gumroad.com/l/understanding-visual-way-collection
+-->
+
+<header class="nav">
+  <a class="brand" href="#top">in a <span>visual way</span></a>
+  <nav>
+    <a href="#books">Books</a>
+    <a href="#inside">Peek inside</a>
+    <a href="#author">Author</a>
+    <a class="btn btn-small" href="#buy">Get the books</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">A book collection by Aurélie Vache</p>
+      <h1>Understanding Cloud Native technologies <em class="scribble">in a visual way</em></h1>
+      <p class="lead">Kubernetes, Docker and Kyverno explained with hand-drawn sketchnotes. One concept per page, real commands, and tips you can use straight away.</p>
+      <div class="cta">
+        <a class="btn" href="#books">Browse the books</a>
+        <a class="btn btn-ghost" href="#inside">See sample pages</a>
+      </div>
+      <ul class="formats">
+        <li><strong>Paperback</strong> on Amazon</li>
+        <li><strong>Ebook (PDF)</strong> on Gumroad</li>
+        <li><a href="#bundle"><strong>All 3 ebooks</strong> in one bundle</a></li>
+      </ul>
+    </div>
+    <div class="hero-covers" aria-hidden="true">
+      <img class="cover c1" src="images/covers/kubernetes.jpg" alt="">
+      <img class="cover c2" src="images/covers/docker.jpg" alt="">
+      <img class="cover c3" src="images/covers/kyverno.jpg" alt="">
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="why-item">
+      <span class="why-icon">✏️</span>
+      <h3>Sketchnotes, not walls of text</h3>
+      <p>Every concept is drawn. Pods, Services, layers and policies become pictures you remember.</p>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">⌨️</span>
+      <h3>Hands-on</h3>
+      <p>Each page pairs the drawing with the real <code>kubectl</code>, <code>docker</code> or YAML you need.</p>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">💡</span>
+      <h3>Tips included</h3>
+      <p>Tricks, pitfalls and tools picked up from years of running these technologies in production.</p>
+    </div>
+  </section>
+
+  <section id="books" class="books">
+    <h2 class="section-title">The collection</h2>
+
+    <article class="book" id="kubernetes">
+      <img class="book-cover" src="images/covers/kubernetes.jpg" alt="Cover of Understanding Kubernetes in a visual way" loading="lazy">
+      <div class="book-body">
+        <p class="tag tag-blue">Kubernetes</p>
+        <h3>Understanding Kubernetes in a visual way</h3>
+        <p class="sub">Learn &amp; discover Kubernetes in sketchnotes, with some tips included.</p>
+        <p>From your first Pod to RBAC, Network Policies and debugging a cluster: the whole Kubernetes landscape drawn step by step. Updated with every release, including what changed from Kubernetes 1.32 to 1.37.</p>
+        <ul class="chips">
+          <li>Pods &amp; probes</li><li>Deployments</li><li>Services &amp; Ingress</li><li>Storage</li><li>Autoscaling</li><li>RBAC</li><li>Network Policies</li><li>Troubleshooting</li><li>k9s, Kustomize, Velero…</li>
+        </ul>
+        <p class="meta">290+ pages · English</p>
+        <div class="buy">
+          <a class="btn" data-buy="kubernetes-paperback" href="https://www.amazon.com/Understanding-Kubernetes-visual-way-sketchnotes/dp/B0BB619188" target="_blank" rel="noopener">Paperback on Amazon</a>
+          <a class="btn btn-ghost" data-buy="kubernetes-ebook" href="https://aurelievache.gumroad.com/l/understanding-kubernetes-visual-way" target="_blank" rel="noopener">Ebook on Gumroad</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book reverse" id="docker">
+      <img class="book-cover" src="images/covers/docker.jpg" alt="Cover of Understanding Docker in a visual way" loading="lazy">
+      <div class="book-body">
+        <p class="tag tag-sky">Docker</p>
+        <h3>Understanding Docker in a visual way</h3>
+        <p class="sub">Learn &amp; discover Docker in sketchnotes, with some tips included.</p>
+        <p>Images, layers, containers, volumes and networks, then every Dockerfile instruction one by one. It goes on to security (Scout, SBOM, non-root), Compose, Bake and the tools that make daily work easier.</p>
+        <ul class="chips">
+          <li>Images &amp; layers</li><li>Containers</li><li>Volumes</li><li>Networks</li><li>Dockerfile A→Z</li><li>Security &amp; SBOM</li><li>Compose</li><li>Bake</li><li>Dive, Trivy, Cosign…</li>
+        </ul>
+        <p class="meta">260+ pages · English</p>
+        <div class="buy">
+          <a class="btn" data-buy="docker-paperback" href="https://www.amazon.com/Understanding-Docker-visual-way-sketchnotes/dp/B0BT6ZXR1W" target="_blank" rel="noopener">Paperback on Amazon</a>
+          <a class="btn btn-ghost" data-buy="docker-ebook" href="https://aurelievache.gumroad.com/l/understanding-docker-visual-way" target="_blank" rel="noopener">Ebook on Gumroad</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book" id="kyverno">
+      <img class="book-cover" src="images/covers/kyverno.jpg" alt="Cover of Understanding Kyverno in a visual way" loading="lazy">
+      <div class="book-body">
+        <p class="tag tag-orange">Kyverno <span class="new">New</span></p>
+        <h3>Understanding Kyverno in a visual way</h3>
+        <p class="sub">Learn &amp; discover Kyverno in sketchnotes, with some tips included.</p>
+        <p>Policy as code for Kubernetes, made visual. What Kyverno is, how it works, and every rule type: validate, mutate, generate, cleanup and image verification, with the new CEL-based policies. Also covers policy reports, exceptions, testing and troubleshooting.</p>
+        <ul class="chips">
+          <li>How Kyverno works</li><li>CEL</li><li>ValidatingPolicy</li><li>MutatingPolicy</li><li>GeneratingPolicy</li><li>DeletingPolicy</li><li>ImageValidatingPolicy</li><li>Policy Reports</li><li>Chainsaw</li>
+        </ul>
+        <p class="meta">100+ pages · English</p>
+        <div class="buy">
+          <a class="btn" data-buy="kyverno-paperback" href="https://www.amazon.com/Understanding-Kyverno-visual-way-sketchnotes/dp/B0HPZLV5VT" target="_blank" rel="noopener">Paperback on Amazon</a>
+          <a class="btn btn-ghost" data-buy="kyverno-ebook" href="https://aurelievache.gumroad.com/l/understanding-kyverno-visual-way" target="_blank" rel="noopener">Ebook on Gumroad</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="inside" class="inside">
+    <h2 class="section-title">Peek inside</h2>
+    <p class="section-lead">This is what a page looks like. Click a page to enlarge it.</p>
+    <div class="pages">
+      <figure><a href="images/pages/kube-p29.jpg" class="zoom"><img src="images/pages/kube-p29.jpg" alt="Sample page: Kubernetes Pod" loading="lazy"></a><figcaption>Kubernetes · Pod</figcaption></figure>
+      <figure><a href="images/pages/docker-p36.jpg" class="zoom"><img src="images/pages/docker-p36.jpg" alt="Sample page: Docker image layers" loading="lazy"></a><figcaption>Docker · Layers</figcaption></figure>
+      <figure><a href="images/pages/kyverno-concretely.jpg" class="zoom"><img src="images/pages/kyverno-concretely.jpg" alt="Sample page: what Kyverno can do, concretely" loading="lazy"></a><figcaption>Kyverno · What is it?</figcaption></figure>
+      <figure><a href="images/pages/kube-p120.jpg" class="zoom"><img src="images/pages/kube-p120.jpg" alt="Sample page: Kubernetes Service" loading="lazy"></a><figcaption>Kubernetes · Service</figcaption></figure>
+      <figure><a href="images/pages/docker-p45.jpg" class="zoom"><img src="images/pages/docker-p45.jpg" alt="Sample page: Docker container" loading="lazy"></a><figcaption>Docker · Container</figcaption></figure>
+      <figure><a href="images/pages/kyverno-p30.jpg" class="zoom"><img src="images/pages/kyverno-p30.jpg" alt="Sample page: Kyverno Validate rules" loading="lazy"></a><figcaption>Kyverno · Validate</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="buy" class="formats-section">
+    <h2 class="section-title">Pick your format</h2>
+    <div class="bundle" id="bundle">
+      <img src="images/og-collection.jpg" alt="The three books of the collection: Kubernetes, Docker and Kyverno in a visual way" loading="lazy">
+      <div class="bundle-body">
+        <p class="tag tag-orange">Best value</p>
+        <h3>The complete collection</h3>
+        <p>Kubernetes, Docker and Kyverno: all three ebooks in a single bundle on Gumroad.</p>
+        <a class="btn btn-orange" data-buy="bundle" href="https://aurelievache.gumroad.com/l/understanding-visual-way-collection" target="_blank" rel="noopener">Get the ebook bundle</a>
+      </div>
+    </div>
+    <div class="format-cards">
+      <div class="format-card">
+        <span class="format-icon">📖</span>
+        <h3>Paperback</h3>
+        <p>A printed book to keep on your desk, annotate, and get signed at a conference.</p>
+        <a class="btn" href="https://www.amazon.com/stores/author/B09WHB5YR6" target="_blank" rel="noopener">Amazon author page</a>
+      </div>
+      <div class="format-card">
+        <span class="format-icon">💻</span>
+        <h3>Ebook (PDF)</h3>
+        <p>Instant download, searchable, with a clickable table of contents.</p>
+        <a class="btn" href="https://aurelievache.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="author" class="author">
+    <img class="author-avatar" src="images/avatar.jpg" alt="Sketch of Aurélie Vache">
+    <div>
+      <h2 class="section-title left">About the author</h2>
+      <p><strong>Aurélie Vache</strong> is a Developer Advocate at OVHcloud and has spent many years building and running Cloud Native platforms. She started drawing sketchnotes to explain Kubernetes to herself and her colleagues. Those drawings became this collection, read by thousands of developers, ops and SREs around the world.</p>
+      <p>She also speaks at tech conferences and community events, often with a few books to sign.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> Aurélie Vache · <em>Understanding … in a visual way</em></p>
+  <p><a href="https://www.amazon.com/stores/author/B09WHB5YR6" target="_blank" rel="noopener">Amazon</a> · <a href="https://aurelievache.gumroad.com/" target="_blank" rel="noopener">Gumroad</a></p>
+</footer>
+
+<dialog id="lightbox" aria-label="Enlarged page">
+  <button class="close" aria-label="Close">×</button>
+  <img alt="">
+</dialog>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('a.zoom').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    lbImg.src = a.href;
+    lbImg.alt = a.querySelector('img').alt;
+    lb.showModal();
+  }));
+  lb.addEventListener('click', () => lb.close());
+</script>
+</body>
+</html>
