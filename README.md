@@ -30,4 +30,6 @@ Paperback buttons link to each book's Amazon.com page, ebook buttons to its Gumr
 
 1. Push to `main`.
 2. In the repository, go to **Settings → Pages**, set **Source** to *Deploy from a branch*, then pick `main` and `/ (root)`.
-3. The site is served at `https://scraly.github.io/understanding-in-a-visual-way/`.
+3. The site is served at **https://inavisualway.com/** (custom domain set in the `CNAME` file and in Settings → Pages).
+
+The social preview (`og:image`, `twitter:image`), `og:url` and `canonical` tags in `index.html`, as well as `sitemap.xml` and `robots.txt`, use this domain: update them if it changes.
