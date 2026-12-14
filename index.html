@@ -46,6 +46,7 @@
   <nav>
     <a href="#books">Books</a>
     <a href="#inside">Peek inside</a>
+    <a href="#teams">For teams</a>
     <a href="#author">Author</a>
     <a class="btn btn-small" href="#buy">Get the books</a>
   </nav>
@@ -208,6 +209,23 @@
     </div>
   </section>
 
+  <section id="teams" class="teams">
+    <div class="teams-card">
+      <div class="teams-body">
+        <h2 class="section-title left">For teams &amp; companies</h2>
+        <p>Buying for your team, a training session or an event? Get in touch for multiple copies, in paperback or ebook.</p>
+        <ul class="teams-list">
+          <li>Bulk orders of paperbacks</li>
+          <li>Ebooks for a whole team</li>
+          <li>Signed copies and book signing sessions</li>
+        </ul>
+      </div>
+      <div class="teams-cta">
+        <a class="btn btn-orange mail" data-subject="Bulk order - Understanding ... in a visual way" data-body="Hi Aurélie,||Company:|Books:|Quantity:|Format (paperback / ebook):|Delivery country:||Thanks!" href="#contact">Ask for a quote</a>
+      </div>
+    </div>
+  </section>
+
   <section id="author" class="author">
     <img class="author-avatar" src="images/avatar.jpg" alt="Photo of Aurélie Vache">
     <div>
@@ -228,7 +246,7 @@
       <img src="images/book-signing.jpg" alt="Aurélie Vache signing a copy of Understanding Kubernetes in a visual way for a reader at a conference booth" loading="lazy">
       <figcaption>
         <span class="signing-title">See you at the next book signing!</span>
-        <span>Aurélie regularly signs copies at conferences. Want a signing session at your event? Get in touch. <a href="https://noti.st/aurelievache" target="_blank" rel="noopener">See where she speaks next</a>.</span>
+        <span>Aurélie regularly signs copies at conferences. Want a signing session at your event? <a class="mail" data-subject="Book signing session" href="#contact">Get in touch</a>. <a href="https://noti.st/aurelievache" target="_blank" rel="noopener">See where she speaks next</a>.</span>
       </figcaption>
     </figure>
   </section>
@@ -262,6 +280,14 @@
     lb.showModal();
   }));
   lb.addEventListener('click', () => lb.close());
+
+  // Build the address at runtime so it is not sitting in the HTML for scrapers.
+  const addr = ['books', 'inavisualway.com'].join('@');
+  document.querySelectorAll('a.mail').forEach(a => {
+    const q = ['subject=' + encodeURIComponent(a.dataset.subject || '')];
+    if (a.dataset.body) q.push('body=' + encodeURIComponent(a.dataset.body.split('|').join('\r\n')));
+    a.href = 'mailto:' + addr + '?' + q.join('&');
+  });
 </script>
 </body>
 </html>

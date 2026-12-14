@@ -327,3 +327,21 @@ dialog#lightbox .close {
   .bonus-cover { max-width: 200px; margin: 0 auto; }
   .bonus-tags { justify-content: center; }
 }
+
+/* ---------- teams & companies ---------- */
+.teams { padding-top: 0 !important; }
+.teams-card {
+  display: grid; grid-template-columns: 1.6fr 1fr; gap: 2rem; align-items: center;
+  background: var(--paper); border: 2px solid var(--ink); border-radius: 18px;
+  padding: clamp(1.5rem, 4vw, 2.5rem); box-shadow: 6px 6px 0 var(--sky);
+}
+.teams-body p { color: var(--ink-soft); margin: .3rem 0 1rem; }
+.teams-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; color: var(--ink-soft); }
+.teams-list li::before { content: "✓ "; color: var(--orange); font-weight: 700; }
+.teams-cta { text-align: center; }
+.teams-mail { margin: .8rem 0 0; color: var(--ink-soft); font-size: .9rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 900px) {
+  .teams-card { grid-template-columns: 1fr; text-align: center; }
+  .teams-list { justify-items: center; }
+}
