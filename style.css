@@ -266,3 +266,15 @@ dialog#lightbox .close {
 @media (max-width: 900px) {
   .bundle { grid-template-columns: 1fr; text-align: center; }
 }
+
+/* ---------- author badges ---------- */
+.badges { list-style: none; padding: 0; margin: .4rem 0 1.2rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.badge {
+  font-size: .85rem; font-weight: 600;
+  padding: .35rem .85rem; border-radius: 999px;
+  border: 2px solid currentColor; background: #fff;
+}
+.badge-cncf   { color: #0b6fb8; }
+.badge-docker { color: #1d63ed; }
+.badge-gde    { color: #188038; }
+@media (max-width: 900px) { .badges { justify-content: center; } }
